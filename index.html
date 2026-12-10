@@ -103,8 +103,9 @@ header{
 
 /* ---------- hero ---------- */
 .hero{padding:36px 0 16px;background:radial-gradient(120% 90% at 50% 0%, #FFF2EC 0%, #FFFFFF 62%)}
-.hero-in{display:grid;gap:32px;align-items:center}
-@media(min-width:900px){.hero-in{grid-template-columns:1fr 1fr;gap:56px;padding:24px 0 8px;align-items:center}}
+.hero-in{display:grid;gap:32px;align-items:center;min-width:0}
+.hero-in > div{min-width:0}
+@media(min-width:900px){.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:52px;padding-top:24px;padding-bottom:8px;align-items:center}}
 @media(max-width:899px){.hero-in{gap:30px}}
 .appicon{
   width:104px;height:104px;border-radius:26px;flex:none;
@@ -149,7 +150,7 @@ h1 em{font-style:normal;color:var(--gold)}
   background:radial-gradient(circle at 50% 45%, rgba(255,138,0,.28), rgba(255,138,0,0) 62%);
   filter:blur(6px);
 }
-.hero-art img{position:relative;width:min(420px,92%);height:auto;aspect-ratio:1/1;border-radius:34px;box-shadow:var(--shadow-lg)}
+.hero-art img{position:relative;width:min(330px,86%);height:auto;aspect-ratio:1/1;border-radius:34px;box-shadow:var(--shadow-lg)}
 @media(max-width:640px){.hero-art img{width:min(210px,54vw);border-radius:26px}}
 @media(max-width:380px){.hero-art img{width:min(180px,50vw);border-radius:22px}}
 
@@ -440,6 +441,15 @@ header.scrolled{box-shadow:0 6px 24px rgba(20,18,10,.07);background:rgba(255,255
   .band p{font-size:16.5px}
   .f-bottom{font-size:13.5px}
   .disc{font-size:13.5px}
+}
+</style>
+
+<style>
+/* 900-1100px: dono buttons ek hi row me fit ho jayein */
+@media (min-width:900px) and (max-width:1100px){
+  .big-dl{padding:15px 22px;font-size:16.5px}
+  .btn-tg{padding:14px 20px;font-size:15.5px}
+  .cta{gap:10px}
 }
 </style>
 </head>
