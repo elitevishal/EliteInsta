@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eliteinsta.eliteofficial.in/sitemap.xml
