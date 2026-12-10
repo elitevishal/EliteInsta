@@ -104,8 +104,8 @@ header{
 /* ---------- hero ---------- */
 .hero{padding:36px 0 16px;background:radial-gradient(120% 90% at 50% 0%, #FFF2EC 0%, #FFFFFF 62%)}
 .hero-in{display:grid;gap:32px;align-items:center}
-@media(min-width:1000px){.hero-in{grid-template-columns:1fr 1fr;gap:56px;padding:24px 0 8px;align-items:center}}
-@media(max-width:999px){.hero-in{gap:30px}}
+@media(min-width:900px){.hero-in{grid-template-columns:1fr 1fr;gap:56px;padding:24px 0 8px;align-items:center}}
+@media(max-width:899px){.hero-in{gap:30px}}
 .appicon{
   width:104px;height:104px;border-radius:26px;flex:none;
   box-shadow:0 10px 30px rgba(20,18,10,.16), 0 0 0 1px rgba(0,0,0,.06);
@@ -149,7 +149,7 @@ h1 em{font-style:normal;color:var(--gold)}
   background:radial-gradient(circle at 50% 45%, rgba(255,138,0,.28), rgba(255,138,0,0) 62%);
   filter:blur(6px);
 }
-.hero-art img{position:relative;width:min(360px,78vw);height:auto;aspect-ratio:1/1;border-radius:34px;box-shadow:var(--shadow-lg)}
+.hero-art img{position:relative;width:min(420px,92%);height:auto;aspect-ratio:1/1;border-radius:34px;box-shadow:var(--shadow-lg)}
 @media(max-width:640px){.hero-art img{width:min(210px,54vw);border-radius:26px}}
 @media(max-width:380px){.hero-art img{width:min(180px,50vw);border-radius:22px}}
 
@@ -385,7 +385,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(20,18,10,.07);background:rgba(255,255
 
 <style>
 /* mobile hero centring */
-@media (max-width:999px){
+@media (max-width:899px){
   .hero-in{text-align:center}
   .hero-in .kicker{margin-left:auto;margin-right:auto}
   .hero-in .sub{margin-left:auto;margin-right:auto}
@@ -404,7 +404,7 @@ header.scrolled{box-shadow:0 6px 24px rgba(20,18,10,.07);background:rgba(255,255
 
 <style>
 /* desktop: sab kuch bada */
-@media (min-width:1000px){
+@media (min-width:900px){
   body{font-size:17px}
   .sub{font-size:18px;max-width:54ch}
   h1{font-size:clamp(46px,3.5vw,58px);letter-spacing:-2px}
